@@ -1,5 +1,3 @@
-Welcome to the xequemateopensource wiki!
-
 O robô está em processo de construção seja bem-vindo(a) a colaborar!
 
 Abaixo está uma lista de funcionalidades que ainda faltam ser implementadas (lista em construção e será incrementada de acordo com as necessidades do robô):
